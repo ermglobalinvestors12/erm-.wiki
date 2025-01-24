@@ -2,7 +2,7 @@
 
 The Indian residential plotting business is on the rise. Urbanization, infrastructural development, and increasing demand for housing have made the land a very stable and lucrative investment. [Residential Plots](https://www.ermglobalinvestors.com/residential-plots/) provide greater flexibility, potential for appreciation, and lesser maintenance costs than built properties in India, thus being good for investment gain in the short or longer term. For both the investor and an investment in residential plots in India will be the best.
 
-**## Affordability and Value Appreciation in 2025**
+## Affordability and Value Appreciation in 2025
 
 Residential property investment through residential plots too is the best investment opportunity as compared to already completed properties, as such if new or old investors decide to invest in residential plots in India. Residential plots are suitable for people looking for a low-maintenance alternative and offer an enormous potential for value appreciation, especially in the up-and-coming cities and suburban areas. With the rapid urbanization and infrastructure developments tier-2 and tier-3 cities are achieving a good value-inflation. By making a strategic investment in the residential plots, the investors can ensure the maximum returns and thus volume of the capital they invest into this one time investment will be quite low in the year 2025.
 
