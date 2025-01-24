@@ -1,4 +1,5 @@
-**## Introduction **
+## Introduction
+
 The Indian residential plotting business is on the rise. Urbanization, infrastructural development, and increasing demand for housing have made the land a very stable and lucrative investment. [Residential Plots](https://www.ermglobalinvestors.com/residential-plots/) provide greater flexibility, potential for appreciation, and lesser maintenance costs than built properties in India, thus being good for investment gain in the short or longer term. For both the investor and an investment in residential plots in India will be the best.
 
 **## Affordability and Value Appreciation in 2025**
